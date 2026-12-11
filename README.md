@@ -44,7 +44,8 @@ I’m a PHD student in Computer Science at the University of Massachusetts Bosto
   <td align="center"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" /></td>
   </tr>
 </table>
----
+
+
 ![Snake animation](https://github.com/Avanith12/Avanith12/blob/output/github-contribution-grid-snake.svg)
 Thanks for stopping by!
 
